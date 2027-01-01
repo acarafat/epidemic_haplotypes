@@ -1,0 +1,6 @@
+Depth 0 
+cluster names:	 1 
+cluster log marginal likelihood:	 -537716.840949382 
+Depth 1 
+cluster names:	 1	2	3	4	5	6	7 
+cluster log marginal likelihood:	 -50176.4839389199	-8457.58713590433	-117098.375556827	-6017.07059152139	-22939.0528508381	-32850.7335001221	-5814.56147515 

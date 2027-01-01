@@ -1,0 +1,17 @@
+.DS_Store
+.Rproj.user
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+.ipynb_checkpoints/
+~$*
+Results/*
+!Results/.gitkeep
+!Results/recombination/
+Results/recombination/*
+!Results/recombination/.gitkeep
+data/bootstrap/csv/
+data/gwas/pangenome_matrix_genes_t0.tr.tab
+data/gwas/pan_gene_presence2.csv
+__pycache__/
