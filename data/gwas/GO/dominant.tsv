@@ -1,0 +1,12 @@
+GO_biological_processes	#Genes	count	expected	over/under	fold_enrichment	p-value
+regulation of cell communication (GO:0010646)	1	2	.00	+	 100	5.98E-04
+regulation of signaling (GO:0023051)	1	2	.00	+	 > 100	5.98E-04
+regulation of signal transduction (GO:0009966)	1	2	.00	+	 100	5.98E-04
+developmental process (GO:0032502)	2	3	.00	+	 > 100	7.30E-07
+anatomical structure development (GO:0048856)	2	2	.00	+	 100	1.19E-03
+regulation of cell differentiation (GO:0045595)	2	2	.00	+	 100	1.19E-03
+cellular response to abiotic stimulus (GO:0071214)	3	2	.00	+	 100	1.99E-03
+cellular response to environmental stimulus (GO:0104004)	3	2	.00	+	 > 100	1.99E-03
+regulation of response to stimulus (GO:0048583)	3	2	.00	+	 100	1.99E-03
+regulation of localization (GO:0032879)	15	2	.01	+	 100	2.70E-02
+regulation of molecular function (GO:0065009)	18	2	.01	+	 100	3.77E-02

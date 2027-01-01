@@ -1,0 +1,57 @@
+02/01/2022 09:54:15 PM    ==== Scoary started ====
+02/01/2022 09:54:15 PM    Command: /Users/arafat/anaconda3/bin/scoary -g pan_gene_presence.csv -t trait.csv --no_pairwise
+02/01/2022 09:54:15 PM    Performing no pairwise comparisons. Ignoring all tree related options (user tree, population aware-correction, permutations).
+02/01/2022 09:54:15 PM    Reading gene presence absence file
+02/01/2022 09:54:33 PM    Ignoring relatedness among input sample and performing only population structure-naive analysis.
+02/01/2022 09:54:33 PM    Reading traits file
+02/01/2022 09:54:33 PM    ERROR: Some isolates in your gene presence absence file were not represented in your traits file. These will count as MISSING data and will not be included.
+02/01/2022 09:54:33 PM    ERROR: Some isolates in your gene presence absence file were not represented in your traits file. These will count as MISSING data and will not be included.
+02/01/2022 09:54:33 PM    ERROR: Some isolates in your gene presence absence file were not represented in your traits file. These will count as MISSING data and will not be included.
+02/01/2022 09:54:33 PM    ERROR: Some isolates in your gene presence absence file were not represented in your traits file. These will count as MISSING data and will not be included.
+02/01/2022 09:54:33 PM    ERROR: Some isolates in your gene presence absence file were not represented in your traits file. These will count as MISSING data and will not be included.
+02/01/2022 09:54:33 PM    ERROR: Some isolates in your gene presence absence file were not represented in your traits file. These will count as MISSING data and will not be included.
+02/01/2022 09:54:33 PM    Finished loading files into memory.
+
+
+02/01/2022 09:54:33 PM    ==== Performing statistics ====
+02/01/2022 09:54:33 PM    -- Filtration options --
+02/01/2022 09:54:33 PM    Individual (Naive):    0.05
+02/01/2022 09:54:33 PM    Collapse genes:    False
+
+
+02/01/2022 09:54:33 PM    Tallying genes and performing statistical analyses
+02/01/2022 09:54:33 PM    Gene-wise counting and Fisher's exact tests for trait: dominant
+02/01/2022 09:55:18 PM    Adding p-values adjusted for testing multiple hypotheses
+02/01/2022 09:55:18 PM    Gene-wise counting and Fisher's exact tests for trait: epidemic
+02/01/2022 09:56:03 PM    Adding p-values adjusted for testing multiple hypotheses
+02/01/2022 09:56:03 PM    Gene-wise counting and Fisher's exact tests for trait: all1
+02/01/2022 09:56:51 PM    Adding p-values adjusted for testing multiple hypotheses
+02/01/2022 09:56:51 PM    Gene-wise counting and Fisher's exact tests for trait: I3
+02/01/2022 09:57:34 PM    Adding p-values adjusted for testing multiple hypotheses
+02/01/2022 09:57:34 PM    Gene-wise counting and Fisher's exact tests for trait: R3
+02/01/2022 09:58:17 PM    Adding p-values adjusted for testing multiple hypotheses
+02/01/2022 09:58:17 PM    Gene-wise counting and Fisher's exact tests for trait: spp
+02/01/2022 09:59:06 PM    Adding p-values adjusted for testing multiple hypotheses
+02/01/2022 09:59:07 PM    Storing results: dominant
+02/01/2022 09:59:07 PM    Skipping population structure-aware analyses.
+02/01/2022 09:59:07 PM    Storing results to file
+02/01/2022 09:59:07 PM    Storing results: epidemic
+02/01/2022 09:59:07 PM    Skipping population structure-aware analyses.
+02/01/2022 09:59:07 PM    Storing results to file
+02/01/2022 09:59:07 PM    Storing results: all1
+02/01/2022 09:59:07 PM    Skipping population structure-aware analyses.
+02/01/2022 09:59:07 PM    Storing results to file
+02/01/2022 09:59:08 PM    Storing results: I3
+02/01/2022 09:59:08 PM    Skipping population structure-aware analyses.
+02/01/2022 09:59:08 PM    Storing results to file
+02/01/2022 09:59:08 PM    Storing results: R3
+02/01/2022 09:59:08 PM    Skipping population structure-aware analyses.
+02/01/2022 09:59:08 PM    Storing results to file
+02/01/2022 09:59:08 PM    Storing results: spp
+02/01/2022 09:59:08 PM    Skipping population structure-aware analyses.
+02/01/2022 09:59:08 PM    Storing results to file
+02/01/2022 09:59:08 PM    
+
+02/01/2022 09:59:08 PM    ==== Finished ====
+02/01/2022 09:59:08 PM    Checked a total of 156423 genes for associations to 6 trait(s). Total time used: 293 seconds.
+02/01/2022 09:59:08 PM    Scoary finished successfully, but with ERRORS. Please check your log file.

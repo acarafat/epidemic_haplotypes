@@ -1,0 +1,7 @@
+GO_biological_processes	#Genes	count	expected	over/under	fold_enrichment	p-value
+fatty acid elongation (GO:0030497)	19	5	.05	+	93.57	2.98E-06
+fatty acid biosynthetic process (GO:0006633)	56	5	.16	+	31.75	3.90E-04
+monocarboxylic acid biosynthetic process (GO:0072330)	84	5	.24	+	21.16	2.59E-03
+lipid biosynthetic process (GO:0008610)	117	5	.33	+	15.20	1.22E-02
+fatty acid metabolic process (GO:0006631)	118	5	.33	+	15.07	1.26E-02
+Unclassified (UNCLASSIFIED)	4368	14	12.28	+	1.14	0.00E00

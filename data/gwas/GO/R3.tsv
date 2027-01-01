@@ -1,0 +1,10 @@
+GO_biological_processes	#Genes	count	expected	over/under	fold_enrichment	p-value
+gamma-aminobutyric acid metabolic process (GO:0009448)	4	2	.01	+	 100	3.56E-02
+cellular amino acid metabolic process (GO:0006520)	269	7	.53	+	13.30	2.68E-04
+alpha-amino acid metabolic process (GO:1901605)	201	5	.39	+	12.71	2.22E-02
+organic acid metabolic process (GO:0006082)	547	9	1.07	+	8.41	1.42E-04
+carboxylic acid metabolic process (GO:0019752)	523	8	1.02	+	7.82	1.59E-03
+oxoacid metabolic process (GO:0043436)	530	8	1.04	+	7.72	1.76E-03
+small molecule metabolic process (GO:0044281)	816	9	1.60	+	5.64	4.05E-03
+biosynthetic process (GO:0009058)	916	9	1.79	+	5.02	1.05E-02
+Unclassified (UNCLASSIFIED)	4368	5	8.55	-	.59	0.00E00
